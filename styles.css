@@ -1,0 +1,40 @@
+/* Selector universal */
+*{
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Fondo de la página */
+body{
+    background-color: #f0f0f0;
+}
+
+/* Tarjeta principal */
+.contenedor{
+    width: 500px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Selector por etiqueta */
+h1{
+    color: darkblue;
+}
+
+/* Selector por clase */
+.post{
+    background-color: #fff4b5;
+    border: 3px solid orange;
+    padding: 15px;
+    margin: 20px;
+    width: 400px;
+    border-radius: 10px;
+}
+
+/* Selector por ID */
+#footer{
+    color: darkred;
+    font-size: 20px;
+}
